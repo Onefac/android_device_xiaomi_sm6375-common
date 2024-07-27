@@ -5,10 +5,18 @@
 //
 
 cc_binary {
+    name: "sensor-notifier",
     vendor: true,
 
+    init_rc: ["sensor-notifier.rc"],
+
     srcs: [
+        "main.cpp",
+        "SensorNotifier.cpp",
+        "utils/SensorNotifierUtils.cpp",
     ],
+
+    local_include_dirs: ["include"],
 
     shared_libs: [
         "libbase",

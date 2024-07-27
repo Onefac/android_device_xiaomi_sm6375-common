@@ -340,3 +340,5 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, vendor/xiaomi/sm6375-common/sm6375-common-vendor.mk)
 
 # Touchscreen
+PRODUCT_PACKAGES += \
+    sensor-notifier
