@@ -10,6 +10,11 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 PRODUCT_COPY_FILES += \
     kernel/xiaomi/sm6375/modules.systemdlkm_blocklist.msm.blair:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/system_dlkm.modules.blocklist
 
+# Partitions
+
+PRODUCT_BUILD_SUPER_PARTITION := false
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
