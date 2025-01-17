@@ -151,6 +151,8 @@ PRODUCT_PACKAGES += \
     libprotobuf-cpp-full
 
 # Sensors
+PRODUCT_PACKAGES += \
+    android.hardware.sensors-service.multihal
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
