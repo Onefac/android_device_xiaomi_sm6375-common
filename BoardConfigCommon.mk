@@ -104,6 +104,14 @@ TARGET_COPY_OUT_VENDOR_DLKM := vendor_dlkm
 BOARD_USES_QCOM_HARDWARE := true
 TARGET_BOARD_PLATFORM := blair
 
+# Properties
+PROPERTIES_PATH := $(COMMON_PATH)/configs/properties
+TARGET_ODM_PROP += $(PROPERTIES_PATH)/odm.prop
+TARGET_PRODUCT_PROP += $(PROPERTIES_PATH)/product.prop
+TARGET_SYSTEM_PROP += $(PROPERTIES_PATH)/system.prop
+TARGET_SYSTEM_EXT_PROP += $(PROPERTIES_PATH)/system_ext.prop
+TARGET_VENDOR_PROP += $(PROPERTIES_PATH)/vendor.prop
+
 # Recovery
 BOARD_USES_RECOVERY_AS_BOOT := true
 TARGET_RECOVERY_FSTAB := $(COMMON_PATH)/init/fstab.default
@@ -113,6 +121,10 @@ TARGET_USERIMAGES_USE_F2FS := true
 
 # RIL
 ENABLE_VENDOR_RIL_SERVICE := true
+
+# Security patch level
+BOOT_SECURITY_PATCH := 2026-06-05
+VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
 # SEPolicy
 include device/qcom/sepolicy_vndr/SEPolicy.mk
