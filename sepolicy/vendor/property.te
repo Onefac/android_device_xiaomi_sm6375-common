@@ -1,0 +1,9 @@
+# Fingerprint
+vendor_public_prop(vendor_fp_prop)
+vendor_restricted_prop(vendor_fp_info_prop)
+
+# Sensors
+vendor_public_prop(vendor_usedframebuffer_prop)
+
+# Thermal
+vendor_public_prop(vendor_thermal_normal_prop)
