@@ -1,0 +1,2 @@
+allow hal_audio_default sound_device:chr_file rw_file_perms;
+allow hal_audio_default vendor_miev_device:chr_file rw_file_perms;
