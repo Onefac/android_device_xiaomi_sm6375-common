@@ -72,6 +72,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     kernel/xiaomi/sm6375/modules.systemdlkm_blocklist.msm.blair:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/system_dlkm.modules.blocklist
 
+# Libinit
+$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):libinit_xiaomi_sm6375)
+
 # Network
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.ipsec_tunnels.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.ipsec_tunnels.xml

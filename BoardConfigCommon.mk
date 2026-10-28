@@ -51,6 +51,9 @@ TARGET_KERNEL_CONFIG := \
     vendor/blair_GKI.config \
     vendor/$(PRODUCT_DEVICE)_GKI.config
 
+# Libinit
+TARGET_RECOVERY_DEVICE_MODULES := libinit_xiaomi_sm6375
+
 # Metadata
 BOARD_USES_METADATA_PARTITION := true
 
