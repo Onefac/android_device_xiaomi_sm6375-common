@@ -126,6 +126,7 @@ camera.disable_zsl_mode=1
 ro.soc.manufacturer=QTI
 
 # Display
+vendor.display.disable_3d_adaptive_tm=1
 vendor.display.disable_excl_rect_partial_fb=1
 vendor.display.disable_excl_rect=0
 vendor.display.disable_hw_recovery_dump=1
