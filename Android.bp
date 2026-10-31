@@ -4,9 +4,9 @@
 //
 
 soong_namespace {
-}
-
-    vendor: true,
+    imports: [
+        "hardware/xiaomi",
+    ],
 }
 
 install_symlink {
