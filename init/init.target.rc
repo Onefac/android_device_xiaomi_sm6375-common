@@ -188,3 +188,6 @@ on property:sys.shutdown.requested=*
     write /sys/kernel/qcom_rproc/shutdown_in_progress 1
     stop vendor.per_proxy
 
+on early-boot
+    # The ADSP/CDSP loaders don't start the modem on 6.1.
+    write /sys/class/remoteproc/remoteproc2/state start
