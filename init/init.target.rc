@@ -65,6 +65,7 @@ import /vendor/etc/init/hw/init.xiaomi.rc
 
 on early-init
     write /proc/sys/kernel/printk_devkmsg ratelimited
+    write /sys/module/firmware_class/parameters/path /vendor/firmware_mnt/image,/vendor/firmware
     export MEMTAG_OPTIONS off
     export ADSP_LIBRARY_PATH /odm/lib/rfsa/adsp;/vendor/lib/rfsa/adsp/;/system/lib/rfsa/adsp;/system/vendor/lib/rfsa/adsp;/dsp
     # set tcp_mtu_probing to 1
