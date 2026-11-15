@@ -325,7 +325,8 @@ DEVICE_MATRIX_FILE := \
 
 DEVICE_MANIFEST_FILE := \
     $(LOCAL_PATH)/configs/vintf/manifest_blair.xml \
-    $(LOCAL_PATH)/configs/vintf/manifest_radio.xml
+    $(LOCAL_PATH)/configs/vintf/manifest_radio.xml \
+    $(LOCAL_PATH)/configs/vintf/manifest_omapi.xml
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
