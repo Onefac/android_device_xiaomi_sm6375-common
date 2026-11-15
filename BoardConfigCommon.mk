@@ -109,6 +109,11 @@ TARGET_COPY_OUT_VENDOR_DLKM := vendor_dlkm
 BOARD_USES_QCOM_HARDWARE := true
 TARGET_BOARD_PLATFORM := blair
 
+# Display
+USE_DEVICE_SPECIFIC_DISPLAY := true
+DEVICE_SPECIFIC_DISPLAY_PATH := hardware/qcom-caf/blair/display
+QCOM_SOONG_NAMESPACE := hardware/qcom-caf/blair
+
 # Properties
 PROPERTIES_PATH := $(COMMON_PATH)/configs/properties
 TARGET_ODM_PROP += $(PROPERTIES_PATH)/odm.prop
