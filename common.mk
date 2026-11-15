@@ -321,7 +321,8 @@ DEVICE_MATRIX_FILE := \
     hardware/qcom-caf/common/compatibility_matrix.xml
 
 DEVICE_MANIFEST_FILE := \
-    $(LOCAL_PATH)/configs/vintf/manifest_blair.xml
+    $(LOCAL_PATH)/configs/vintf/manifest_blair.xml \
+    $(LOCAL_PATH)/configs/vintf/manifest_radio.xml
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
