@@ -114,10 +114,13 @@ vendor.voice.path.for.pcm.voip=true
 
 # Bluetooth
 persist.bluetooth.a2dp_offload.disabled=false
+persist.vendor.bluetooth.modem_nv_support=true
 persist.vendor.qcom.bluetooth.a2dp_offload_cap=sbc-aptx-aptxtws-aptxhd-aac-ldac-aptxadaptive
 persist.vendor.qcom.bluetooth.scram.enabled=false
 persist.vendor.qcom.bluetooth.twsp_state.enabled=false
 ro.bluetooth.a2dp_offload.supported=true
+ro.vendor.bluetooth.wipower=false
+vendor.qcom.bluetooth.soc=hastings
 
 # Camera
 camera.disable_zsl_mode=1
