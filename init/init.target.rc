@@ -188,3 +188,9 @@ on property:sys.shutdown.requested=*
     write /sys/kernel/qcom_rproc/shutdown_in_progress 1
     stop vendor.per_proxy
 
+on early-boot
+    # Boot the ADSP until a legacy adsp_loader is ported with the audio stack.
+    # Already running processors just return -EBUSY.
+    write /sys/class/remoteproc/remoteproc0/state start
+    write /sys/class/remoteproc/remoteproc1/state start
+    write /sys/class/remoteproc/remoteproc2/state start
