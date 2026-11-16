@@ -115,6 +115,10 @@ USE_DEVICE_SPECIFIC_DISPLAY := true
 DEVICE_SPECIFIC_DISPLAY_PATH := hardware/qcom-caf/blair/display
 QCOM_SOONG_NAMESPACE := hardware/qcom-caf/blair
 
+# IPACM
+USE_DEVICE_SPECIFIC_DATA_IPA_CFG_MGR := true
+DEVICE_SPECIFIC_DATA_IPA_CFG_MGR_PATH := hardware/qcom-caf/sm8650/data-ipa-cfg-mgr
+
 # Properties
 PROPERTIES_PATH := $(COMMON_PATH)/configs/properties
 TARGET_ODM_PROP += $(PROPERTIES_PATH)/odm.prop
