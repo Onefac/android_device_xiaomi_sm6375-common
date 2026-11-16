@@ -46,6 +46,7 @@ PRODUCT_PACKAGES += \
     audio.bluetooth.default \
     audio.r_submix.default \
     audio.usb.default \
+    libion_dmabufheap \
     libtinyxml2-v34
 
 PRODUCT_PACKAGES += \
