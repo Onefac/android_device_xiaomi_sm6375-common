@@ -1,0 +1,14 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libion_dmabufheap",
+    srcs: ["ion.cpp"],
+    shared_libs: [
+        "libdmabufheap",
+        "liblog",
+    ],
+    vendor: true,
+}
