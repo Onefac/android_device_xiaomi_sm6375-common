@@ -45,7 +45,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     audio.bluetooth.default \
     audio.r_submix.default \
-    audio.usb.default
+    audio.usb.default \
+    libtinyxml2-v34
 
 PRODUCT_PACKAGES += \
     libbundleaidl \
