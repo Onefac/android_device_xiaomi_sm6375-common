@@ -7,6 +7,7 @@
 cc_library_static {
     name: "libinit_xiaomi_sm6375",
     srcs: ["libinit_xiaomi_sm6375.cpp"],
+    export_include_dirs: ["include"],
     recovery_available: true,
     whole_static_libs: ["libbase"],
     include_dirs: [
