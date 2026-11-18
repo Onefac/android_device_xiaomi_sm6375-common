@@ -1,0 +1,2 @@
+# sscrpcd probes an unlabeled legacy property
+dontaudit vendor_sensors default_prop:file r_file_perms;

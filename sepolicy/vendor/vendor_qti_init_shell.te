@@ -1,0 +1,7 @@
+dontaudit vendor_qti_init_shell default_prop:file r_file_perms;
+
+allow vendor_qti_init_shell proc_page_cluster:file w_file_perms;
+
+# Coresight STM tracing setup from init.qcom.sh, debug only
+dontaudit vendor_qti_init_shell configfs:dir create_dir_perms;
+dontaudit vendor_qti_init_shell vendor_sysfs_qdss_dev:file w_file_perms;

@@ -1,0 +1,8 @@
+# Dolby
+type hal_dms_hwservice, hwservice_manager_type;
+
+# QSEECom
+type vendor_hal_qseecom_hwservice, hwservice_manager_type;
+
+# Fingerprint
+type vendor_hal_fpc_hwservice, hwservice_manager_type;

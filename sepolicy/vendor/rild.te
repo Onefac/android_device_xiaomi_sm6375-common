@@ -1,0 +1,2 @@
+# Stock vendor daemons probe unlabeled legacy properties, as on stock
+dontaudit rild default_prop:file r_file_perms;

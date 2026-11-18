@@ -1,0 +1,2 @@
+# The QTI graphics stack only looks the QSPM HAL up, as on stock
+dontaudit { bootanim mediacodec surfaceflinger } vendor_hal_qspmhal_default:binder call;

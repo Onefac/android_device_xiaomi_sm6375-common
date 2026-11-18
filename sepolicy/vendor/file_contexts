@@ -36,3 +36,16 @@
 # Xiaomi thermal daemon
 /(vendor|system/vendor)/bin/mi_thermald     u:object_r:mi_thermald_exec:s0
 /data/vendor/thermal(/.*)?                  u:object_r:vendor_thermal_data_file:s0
+
+# Audio (legacy APR stack)
+/dev/msm_.*                               u:object_r:audio_device:s0
+
+# Camera
+/mnt/vendor/persist/camera(/.*)?          u:object_r:camera_persist_file:s0
+
+# Dolby
+/vendor/bin/hw/vendor\.dolby\.hardware\.dms@2\.0-service    u:object_r:hal_dms_default_exec:s0
+/vendor/bin/hw/vendor\.dolby\.media\.c2@1\.0-service        u:object_r:mediacodec_exec:s0
+
+# Elliptic ultrasound proximity
+/dev/elliptic[0-9]+                       u:object_r:sensors_device:s0

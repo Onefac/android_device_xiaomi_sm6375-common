@@ -1,0 +1,11 @@
+# Dolby
+vendor.dolby.hardware.dms::IDms                 u:object_r:hal_dms_hwservice:s0
+
+# QSEECom
+vendor.qti.hardware.qseecom::IQSEECom           u:object_r:vendor_hal_qseecom_hwservice:s0
+
+# Fingerprint
+com.fingerprints.extension::IFingerprintEngineering    u:object_r:vendor_hal_fpc_hwservice:s0
+com.fingerprints.extension::IFingerprintNavigation     u:object_r:vendor_hal_fpc_hwservice:s0
+com.fingerprints.extension::IFingerprintSensorTest     u:object_r:vendor_hal_fpc_hwservice:s0
+com.fingerprints.extension::IFpcFingerprintAuthenticator u:object_r:vendor_hal_fpc_hwservice:s0

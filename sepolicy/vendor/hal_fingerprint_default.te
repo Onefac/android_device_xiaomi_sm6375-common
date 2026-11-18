@@ -19,3 +19,14 @@ get_prop(hal_fingerprint_default, vendor_fp_info_prop)
 set_prop(hal_fingerprint_default, vendor_fp_info_prop)
 
 add_service(hal_fingerprint_default, vendor_hal_fingerprint_service_xiaomi)
+
+add_hwservice(hal_fingerprint_default, vendor_hal_fpc_hwservice)
+hwbinder_use(hal_fingerprint_default)
+
+allow hal_fingerprint_default uhid_device:chr_file rw_file_perms;
+allow hal_fingerprint_default vendor_sysfs_fingerprint:dir r_dir_perms;
+allow hal_fingerprint_default vendor_sysfs_fingerprint:file rw_file_perms;
+r_dir_file(hal_fingerprint_default, sysfs_rtc)
+
+# The fingerprint blobs publish their vendor in sys.fp.vendor, unused
+dontaudit hal_fingerprint_default system_prop:property_service set;

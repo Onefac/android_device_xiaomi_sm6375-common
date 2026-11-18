@@ -1,0 +1,5 @@
+r_dir_file(hal_camera_default, camera_persist_file)
+
+# CamX lists every property to apply its overrides
+dontaudit hal_camera_default property_type:file r_file_perms;
+allow hal_camera_default mnt_vendor_file:dir search;

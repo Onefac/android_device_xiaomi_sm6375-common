@@ -1,0 +1,2 @@
+hal_attribute_hwservice(vendor_hal_qseecom, vendor_hal_qseecom_hwservice)
+hwbinder_use(vendor_hal_qseecom_default)

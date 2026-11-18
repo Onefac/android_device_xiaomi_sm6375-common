@@ -1,2 +1,5 @@
 get_prop(mediacodec, graphics_config_prop)
 get_prop(mediacodec, vendor_display_prop)
+
+# The QTI codec2 components list every property
+dontaudit mediacodec property_type:file r_file_perms;

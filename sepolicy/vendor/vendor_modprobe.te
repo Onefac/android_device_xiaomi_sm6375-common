@@ -1,0 +1,2 @@
+# system_dlkm_modprobe.sh lists /
+dontaudit vendor_modprobe rootfs:dir r_dir_perms;
